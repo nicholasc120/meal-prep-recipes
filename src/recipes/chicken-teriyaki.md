@@ -1,6 +1,7 @@
 ---
 title: Chicken Teriyaki
 category: Chicken
+rating: 3
 difficulty: Medium
 portions: 4
 calories: 488
