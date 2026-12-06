@@ -14,20 +14,20 @@ https://www.instagram.com/p/DDAOMp-PS2a/
 
 ## Ingredients
 
-- 4 medium russet potatoes
-- 1 tablespoon olive oil
-- Salt, to taste
-- Pepper, to taste
-- 1 teaspoon garlic powder
-- 1 teaspoon paprika
-- 32oz sirloin steak, thinly sliced
-- 1 white onion, thinly sliced
-- 8 jalapeños, thinly sliced
-- 120g reduced-fat mozzarella, shredded
-- 120g reduced-fat cheddar, shredded
-- Salt, to taste
-- Pepper, to taste
-- 1 tablespoon olive oil
+- [ ] 4 medium russet potatoes
+- [ ] 1 tablespoon olive oil
+- [ ] Salt, to taste
+- [ ] Pepper, to taste
+- [ ] 1 teaspoon garlic powder
+- [ ] 1 teaspoon paprika
+- [ ] 32oz sirloin steak, thinly sliced
+- [ ] 1 white onion, thinly sliced
+- [ ] 8 jalapeños, thinly sliced
+- [ ] 120g reduced-fat mozzarella, shredded
+- [ ] 120g reduced-fat cheddar, shredded
+- [ ] Salt, to taste
+- [ ] Pepper, to taste
+- [ ] 1 tablespoon olive oil
 
 ## Directions:
 

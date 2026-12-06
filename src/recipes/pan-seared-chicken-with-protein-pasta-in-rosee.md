@@ -17,6 +17,6 @@ https://www.youtube.com/shorts/q84O2Ud6Prw
 5 servings - 580 Cal, 42gP
 
 ## ingredients
-- 145g protein pasta (1450 Cal, 100gP)
-- 2x Chicken Breast (600 Cal, 122gP)
-- 2x bottles of Rosee sauce (425ml each) (850 Cal)
+- [ ] 145g protein pasta (1450 Cal, 100gP)
+- [ ] 2x Chicken Breast (600 Cal, 122gP)
+- [ ] 2x bottles of Rosee sauce (425ml each) (850 Cal)

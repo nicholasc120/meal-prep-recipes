@@ -14,15 +14,15 @@ original: true
 3 servings (569 Cal, 42gP)
 
 ## INGREDIENTS:
-- Ground chicken: 454g (635 Cal, 91gP)
-- Eggs: 4 (320 Cal, 26gP)
+- [ ] Ground chicken: 454g (635 Cal, 91gP)
+- [ ] Eggs: 4 (320 Cal, 26gP)
 [Seasoning]
-- White wine: 8 tbsp (96 Cal)
-- Sugar: 3 tbsp (146 Cal)
-- Soy sauce: 3 tbsp (30 Cal)
-- Grated ginger: 2 tsp
+- [ ] White wine: 8 tbsp (96 Cal)
+- [ ] Sugar: 3 tbsp (146 Cal)
+- [ ] Soy sauce: 3 tbsp (30 Cal)
+- [ ] Grated ginger: 2 tsp
 [Rice]
-- 135g Uncooked Rice (480 Cal, 9gP)
+- [ ] 135g Uncooked Rice (480 Cal, 9gP)
 
 ## Instructions
 1. Sauté ground chicken over medium-low heat, breaking it up until it changes colour, and wipe off any excess moisture.

@@ -16,26 +16,26 @@ https://www.tiktok.com/@aussiefitness/video/7339489761884704008?lang=en
 \* Assuming all 45g Cornstach is used
 
 ## Ingredients:
-- 750g Diced Chicken Breast (3 chicken breasts) (900 cal, 168 gP)
-- 1 Tsp Salt, 1 Tsp Garlic Powder, 1/2 Tsp Black Pepper
-- 1 Tsp Olive Oil (40 cal)
-- 45g Cornflour/Cornstarch (not all of this gets used) (~180 cal)
-- 1 Tbsp Olive Oil (119 cal)
-- 1/3 Cup Salt Reduced Soy Sauce (Kikkoman Salt Reduced Soy Sauce) (50 cal, 7gP)
-- 1/3 Cup Water
-- 2 tbsp/6 cloves Minced Garlic 
-- 1 tbsp  (about an inch)Minced Ginger
-- 1 Tbsp Gochujang (56 cal)
-- 40g Honey (122 cal)
-- 3 tsp Rice Wine Vinegar (20 cal)
-- 2 tsp Sesame Oil (81 cal)
-- 3g Cornflour Mixed With Water (~1.25 tsp cornstarch + 1.25 tsp water) (11 cal)
-- 200g Uncooked Rice (716 cal, 13gP)
+- [ ] 750g Diced Chicken Breast (3 chicken breasts) (900 cal, 168 gP)
+- [ ] 1 Tsp Salt, 1 Tsp Garlic Powder, 1/2 Tsp Black Pepper
+- [ ] 1 Tsp Olive Oil (40 cal)
+- [ ] 45g Cornflour/Cornstarch (not all of this gets used) (~180 cal)
+- [ ] 1 Tbsp Olive Oil (119 cal)
+- [ ] 1/3 Cup Salt Reduced Soy Sauce (Kikkoman Salt Reduced Soy Sauce) (50 cal, 7gP)
+- [ ] 1/3 Cup Water
+- [ ] 2 tbsp/6 cloves Minced Garlic
+- [ ] 1 tbsp  (about an inch)Minced Ginger
+- [ ] 1 Tbsp Gochujang (56 cal)
+- [ ] 40g Honey (122 cal)
+- [ ] 3 tsp Rice Wine Vinegar (20 cal)
+- [ ] 2 tsp Sesame Oil (81 cal)
+- [ ] 3g Cornflour Mixed With Water (~1.25 tsp cornstarch + 1.25 tsp water) (11 cal)
+- [ ] 200g Uncooked Rice (716 cal, 13gP)
 
 ## Garnishings
-- Black & White Sesame Seeds
-- Spring Onion/Scallions
-- Sliced Red Chilli
+- [ ] Black & White Sesame Seeds
+- [ ] Spring Onion/Scallions
+- [ ] Sliced Red Chilli
 
 ## Instructions
 - Dice chicken breast and add salt, garlic powder, black pepper, and olive oil and mix

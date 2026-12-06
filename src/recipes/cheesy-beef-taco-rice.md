@@ -15,16 +15,16 @@ https://www.tiktok.com/@aussiefitness/video/7359533040030321941?lang=en
 524 Calories | 47gP
 
 ## Ingredients:
-- 1 Diced Brown Onion
-- 700g Extra Lean Ground Beef (959 Cal, 150gP)
-    - 1.5 lb 10% lean ground beef (1088 Cal, 136 gp) (total: 555 Cal, 43gP)
-- Taco Seasoning (Old El Paso Taco Seasoning - store bought or home made)
-- 4 Diced Garlic Cloves
-- 120g Tomato Paste (can be substituted for tomato puree, passata or canned tomatoes)
-- 200g Washed Uncooked White Rice (approximately 600g cooked) (716 Cal, 13gP)
-- 500ml Beef Stock (or just enough to cover the rice & beef) (15 Cal, 1.8gP)
-- 100g Cheddar Cheese (404 Cal, 23gP)
-- Optional Toppings: Cilantro/Coriander & Light Sour Cream
+- [ ] 1 Diced Brown Onion
+- [ ] 700g Extra Lean Ground Beef (959 Cal, 150gP)
+    - [ ] 1.5 lb 10% lean ground beef (1088 Cal, 136 gp) (total: 555 Cal, 43gP)
+- [ ] Taco Seasoning (Old El Paso Taco Seasoning - store bought or home made)
+- [ ] 4 Diced Garlic Cloves
+- [ ] 120g Tomato Paste (can be substituted for tomato puree, passata or canned tomatoes)
+- [ ] 200g Washed Uncooked White Rice (approximately 600g cooked) (716 Cal, 13gP)
+- [ ] 500ml Beef Stock (or just enough to cover the rice & beef) (15 Cal, 1.8gP)
+- [ ] 100g Cheddar Cheese (404 Cal, 23gP)
+- [ ] Optional Toppings: Cilantro/Coriander & Light Sour Cream
 
 ## Instructions
 - dice brown onion and sautee on medium heat until translucent, then add beef mince.

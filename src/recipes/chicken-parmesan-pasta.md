@@ -16,28 +16,28 @@ Per serving (makes 10)
 43g Protein
 
 ## Ingredients:
-- 4 Chicken Breast (1200 Cal, 224gP)
-- 1, 28oz can of peeled or crushed tomatoes (153 Cal)
-- 2 tablespoons tomato paste (26 Cal)
-- 2 tablespoons minced garlic
-- 1.5 tablespoons coarse salt
-- 1 tablespoon Italian seasoning
-- 1 tsp of black pepper, onion powder, chili flakes
-- 15g parmigiano reggiano (65 Cal, 6gP)
+- [ ] 4 Chicken Breast (1200 Cal, 224gP)
+- [ ] 1, 28oz can of peeled or crushed tomatoes (153 Cal)
+- [ ] 2 tablespoons tomato paste (26 Cal)
+- [ ] 2 tablespoons minced garlic
+- [ ] 1.5 tablespoons coarse salt
+- [ ] 1 tablespoon Italian seasoning
+- [ ] 1 tsp of black pepper, onion powder, chili flakes
+- [ ] 15g parmigiano reggiano (65 Cal, 6gP)
 
 - High: 2-3 hours
 - OR
 - Low: 3-4 hours
 
-- 672g pasta, cooked to 50% (2370 Cal, 85gP) (Aka, cook for half the time shown on the box)
+- [ ] 672g pasta, cooked to 50% (2370 Cal, 85gP) (Aka, cook for half the time shown on the box)
 
-- 300g 2% cottage cheese (288 Cal, 40gP)
-- 1 cup milk (100 Cal, 9gP)
-- 100g 1/3 fat cream cheese (200 Cal, 6gP)
-- 150g parmigiano reggiano (650 Cal, 60gP)
-- Salt & pepper to taste
+- [ ] 300g 2% cottage cheese (288 Cal, 40gP)
+- [ ] 1 cup milk (100 Cal, 9gP)
+- [ ] 100g 1/3 fat cream cheese (200 Cal, 6gP)
+- [ ] 150g parmigiano reggiano (650 Cal, 60gP)
+- [ ] Salt & pepper to taste
 
-- Top with chopped basil
+- [ ] Top with chopped basil
 
 ## Instructions
 - To the slow cooker, add diced chicken breast, peeled/crushed tomatoes, tomato paste, minced garlic, salt, italian seasoning, spices, and fresh-grated parmesan. Let cook for specified instructions

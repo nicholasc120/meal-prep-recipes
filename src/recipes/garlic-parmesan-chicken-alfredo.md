@@ -22,25 +22,25 @@ Per serving (makes 5):
 ## Ingredients:
 
 - Garlic Parmesan Chicken marinade:
-- 10g olive oil (2 tspns)
-- 2 tblspn white wine vinegar
-- 1 teaspoon garlic powder
-- 1/2 teaspoon dried oregano
-- 1/4 teaspoon onion powder
-- 1/4 teaspoon crushed red pepper
-- 1/4 teaspoon salt
-- 1/4 teaspoon pepper
-- 10g Honey (2 tspns)
-- 20g finely grated Parmigiano Reggiano
+- [ ] 10g olive oil (2 tspns)
+- [ ] 2 tblspn white wine vinegar
+- [ ] 1 teaspoon garlic powder
+- [ ] 1/2 teaspoon dried oregano
+- [ ] 1/4 teaspoon onion powder
+- [ ] 1/4 teaspoon crushed red pepper
+- [ ] 1/4 teaspoon salt
+- [ ] 1/4 teaspoon pepper
+- [ ] 10g Honey (2 tspns)
+- [ ] 20g finely grated Parmigiano Reggiano
 
-- 16oz boneless skinless chicken thighs
+- [ ] 16oz boneless skinless chicken thighs
 
 Stealth Health Alfredo Sauce:
-- 350g 2% cottage cheese
-- 80g 1% milk
-- 85g fresh Parmigiano Reggiano
-- Pinch of salt, pepper and garlic powder
-- 320g linguine (dry weight)
+- [ ] 350g 2% cottage cheese
+- [ ] 80g 1% milk
+- [ ] 85g fresh Parmigiano Reggiano
+- [ ] Pinch of salt, pepper and garlic powder
+- [ ] 320g linguine (dry weight)
 
 
 ## Steps

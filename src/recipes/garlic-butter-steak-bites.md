@@ -16,29 +16,29 @@ https://www.tiktok.com/@panaceapalm/video/7293182411188260129
 5 Servings without sauce - 425 Cal, 41gP
 
 ## Ingredients
-- 2lbs top sirloin (1420 Cal, 182gP)
-- Tsp salt & pepper
-- cooking oil spray
-- 15g unsalted butter (105 Cal)
-- 2 cloves garlic (finely chopped)
-- Tsp dried parsley (or fresh!)
+- [ ] 2lbs top sirloin (1420 Cal, 182gP)
+- [ ] Tsp salt & pepper
+- [ ] cooking oil spray
+- [ ] 15g unsalted butter (105 Cal)
+- [ ] 2 cloves garlic (finely chopped)
+- [ ] Tsp dried parsley (or fresh!)
 
 Crispy Potatoes:
-- 900g potatoes (diced into cubes) (600 Cal, 18gP)
-- tsp paprika
-- tsp onion powder
-- tsp garlic powder
-- tsp dried parsley
-- tsp salt & pepper
-- cooking oil spray
+- [ ] 900g potatoes (diced into cubes) (600 Cal, 18gP)
+- [ ] tsp paprika
+- [ ] tsp onion powder
+- [ ] tsp garlic powder
+- [ ] tsp dried parsley
+- [ ] tsp salt & pepper
+- [ ] cooking oil spray
 
 Peppercorn Sauce: 
-- 5g unsalted butter (35 Cal)
-- 1 cup (260ml) beef stock (brand: Tesco)  (10 Cal)
-- 10g crushed and whole peppercorns (from a peppermill)
-- 2 cloves garlic (finely chopped)
-- 45g light cream cheese (brand: Philadelphia lightest) (65 Cal, 3gP)
-- 5g cornstarch mixed with 1-2 tsp of water (prevents clumping) (20 Cal)
+- [ ] 5g unsalted butter (35 Cal)
+- [ ] 1 cup (260ml) beef stock (brand: Tesco)  (10 Cal)
+- [ ] 10g crushed and whole peppercorns (from a peppermill)
+- [ ] 2 cloves garlic (finely chopped)
+- [ ] 45g light cream cheese (brand: Philadelphia lightest) (65 Cal, 3gP)
+- [ ] 5g cornstarch mixed with 1-2 tsp of water (prevents clumping) (20 Cal)
 
 Air fryer and Oven Settings 🔥
 - Air fryer: 200°C | 15-20 Minutes (shake halfway)
