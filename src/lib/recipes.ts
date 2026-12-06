@@ -1,5 +1,13 @@
-import { marked } from 'marked'
+import { Marked } from 'marked'
 import type { Recipe, RecipeFrontmatter, RecipeCategory, RecipeDifficulty } from './types'
+
+const recipeMarkdown = new Marked({
+  renderer: {
+    checkbox({ checked }) {
+      return `<input type="checkbox"${checked ? ' checked' : ''}>`
+    }
+  }
+})
 
 const recipeModules = import.meta.glob<string>('/src/recipes/*.md', {
   query: '?raw',
@@ -40,7 +48,7 @@ function parseFrontmatter(content: string): { frontmatter: Partial<RecipeFrontma
 export async function parseRecipe(slug: string, rawContent: string): Promise<Recipe> {
   const { frontmatter, body } = parseFrontmatter(rawContent)
 
-  const htmlContent = await marked(body)
+  const htmlContent = await recipeMarkdown.parse(body)
 
   return {
     slug,

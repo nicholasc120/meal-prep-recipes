@@ -185,6 +185,16 @@
   list-style-type: disc;
 }
 
+.recipe-content li:has(> input[type="checkbox"]) {
+  list-style: none;
+}
+
+.recipe-content input[type="checkbox"] {
+  margin-right: 0.5rem;
+  accent-color: var(--primary);
+  cursor: pointer;
+}
+
 .recipe-content ol {
   list-style-type: decimal;
 }
