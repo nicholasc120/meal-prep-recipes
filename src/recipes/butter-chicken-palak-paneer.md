@@ -28,4 +28,4 @@ http://cookwithmanali.com/palak-paneer/#wprm-recipe-container-36315
 
 
 ## Notes
-You can remove the palak paneer and 180g of Rice to make 4 servings, with 563 Cal and 47gP each
+You can remove the palak paneer and use 180g of Rice to make 4 servings, with 563 Cal and 47gP each
