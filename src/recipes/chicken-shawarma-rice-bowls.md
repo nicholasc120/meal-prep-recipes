@@ -1,7 +1,7 @@
 ---
 title: Chicken Shawarma Rice Bowls
 category: Chicken
-rating: 3
+rating: 2
 difficulty: Hard
 portions: 5
 calories: 553

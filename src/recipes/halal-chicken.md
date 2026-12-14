@@ -1,6 +1,7 @@
 ---
 title: Halal Guys Chicken and Rice
 category: Chicken
+rating: 4
 difficulty: Hard
 portions: 6
 calories: 576 Cal
